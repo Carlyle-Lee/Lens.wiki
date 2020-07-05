@@ -3,7 +3,7 @@
 #### 1. 更新记录  
 
 #### 2. 功能介绍  
-* Lens 浮窗使用
+* [浮窗使用](https://github.com/iqiyi/Lens/wiki/floating-panel)
 * 功能设置
 * 页面分析
 * 任务分析
