@@ -1,5 +1,4 @@
 ### 页面分析  
-status: updating  
 
 ##### 视图拾取  
 
