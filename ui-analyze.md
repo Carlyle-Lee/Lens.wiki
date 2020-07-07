@@ -67,3 +67,4 @@ Lens 提供了选中界面中的视图元素的基础能力。
 ##### 当前Activity  
 
 视图拾取按钮下方展示的是当前Activity 信息。点击进入`界面分析`页面。
+![img](pics/img_ui_ac_info.png)  
