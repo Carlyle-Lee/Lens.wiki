@@ -66,5 +66,35 @@ Lens 提供了选中界面中的视图元素的基础能力。
 
 ##### 当前Activity  
 
-视图拾取按钮下方展示的是当前Activity 信息。点击进入`界面分析`页面。
+视图拾取按钮下方展示的是当前Activity 信息。点击进入`界面分析`页面。  
 ![img](pics/img_ui_ac_info.png)  
++ 视图层级信息： View Hierarchy, 支持点击展开或者收起。  
++ Activity 对象引用信息：点击进入对象属性面板。  
++ 查看最深视图信息：展示当前界面中最深视图层级的路径。
++ 页面层级信息：展示当前页面中子页面的嵌套信息。（*可点击展开或者收起*）
++ 页面内视图分析；
+
+##### 当前组件 
+展示当前选中的视图相关信息  
+![img](img_ui_view_current_2.png)  
+
++ 视图详情：展示视图的一些基本情况。
++ 点击事件：如果视图上有点击事件，将展示点击事件对象信息。
++ DebugObject：展示抓取的和视图相关的对象信息。点击进入`属性面板`
+   * 添加DebugObject 方法：
+     - Lens 自动添加；
+     - app 成自行添加；（*两个接口任意实现其一*）
+```Java
+public class ViewInfoHandle implements IViewInfoHandle {
+    @Override
+    public Object[] onViewSelect(View selectedView, Object var1, int var2, int var3) {
+      // 自行实现并确定返回内容，可直接返回Object. 或者返回ObjectDescription
+        return new ObjectDescription[]{new ObjectDescription(selectedView, "onViewSelect")};
+    }
+
+    @Override
+    public Object[] onViewAnalyse(Object view, Object value) {
+       // 自行实现并确定返回内容，可直接返回Object. 或者返回ObjectDescription
+        return new ObjectDescription[]{new ObjectDescription(value, "Your Message")};
+    }
+```
