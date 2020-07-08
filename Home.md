@@ -10,7 +10,7 @@
 * 任务分析
 * 网络分析
 * [DataExplorer](https://github.com/iqiyi/Lens/wiki/data-explorer)
-* DataDump
+* [DataDump](https://github.com/iqiyi/Lens/wiki/data-dump)
 * Object Watch
 * 快捷方式
 * AB 测试
