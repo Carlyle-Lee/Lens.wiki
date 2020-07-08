@@ -9,7 +9,7 @@
 * [页面分析](https://github.com/iqiyi/Lens/wiki/ui-analyze)
 * 任务分析
 * 网络分析
-* DataExplorer
+* [DataExplorer](https://github.com/iqiyi/Lens/wiki/data-explorer)
 * DataDump
 * Object Watch
 * 快捷方式
