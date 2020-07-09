@@ -1,7 +1,6 @@
 ####  Lens 让开发更方便  
-* 1.1.0 版本发布，并提交到jcenter。
-
 #### 1. 更新记录  
+* 1.1.0 版本发布，并提交到jcenter。
 
 #### 2. 功能介绍  
 * [浮窗使用](https://github.com/iqiyi/Lens/wiki/floating-panel)
