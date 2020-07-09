@@ -62,4 +62,11 @@ setDefaultUrlFilter("www.baidu,com,www.163.com);
 点击Lens 浮窗网络分析下`抓到XXX 条请求`文案，进入网络分析页面.   
 ![img](pics/img_net_2.png)  
 
+###### 功能说明  
++ 支持URL 过滤。
++ `+` 部分支持点击展开。
++ URL 支持复制、分享。点击`分析`后进入 URL 面板。
++ 点击URL 进入数据请求页面。注意： 数据是点击时，使用抓取到的请求参数，再次请求的。数据仅供参考。
+
+![img](pics/img_net_3.png)  
 
