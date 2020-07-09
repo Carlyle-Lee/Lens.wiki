@@ -15,6 +15,36 @@
 * 快捷方式
 * AB 测试
 #### 3. 如何接入  
+1. 为项目添加Lens SDK 依赖
+```Groovy
+dependencies {
+    debugImplementation 'com.iqiyi.lens:lens:1.1.0'
+    releaseImplementation 'com.iqiyi.lens:lens-no-op:1.1.0'
+}
+```
+2. 在项目中初始化Lens。 
+```Java
+// 初始化Lens
+Lens.init(getApplication(), DebugLog.isDebug());
+
+// 配置Lens
+LensUtil.buildConfig()
+                .defaultOpen(false)
+//                .enableDeviceInfo(true)
+//                .enableKeyLog(KeyLogConfig.builder().addFilter("Main").setMaxLine(1000))
+//                .enableFPS(true)
+//                .enableLaunchTime(true)
+//                .setHookFrameWorkImpl(new HookFramework())
+                .enableActivityAnalyzer(true)
+                .enableNetworkAnalyze(false)
+                .enableCrashInfo(true)
+                .addCustomBlockEntrance(customBlockEntrance, new BlockFactory())
+                .addCustomJumpEntrance(customJumpEntrance, new JumpAction())
+                .initAsPluginMode(Lens.isSDKMode())
+                .enableViewInfo(true)
+                .show(Lens.wrapContext(mApplication), UIUtils.getScreenWidth(mApplication) / 5 * 3);
+
+```
 
 #### 4. API 文档  
 
