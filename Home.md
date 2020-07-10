@@ -26,7 +26,7 @@ dependencies {
 // 初始化Lens
 Lens.init(getApplication(), DebugLog.isDebug());
 
-// 配置Lens
+// 配置Lens: 在Application.onCreate 之后调用
 LensUtil.buildConfig()
                 .defaultOpen(false)
 //                .enableDeviceInfo(true)
