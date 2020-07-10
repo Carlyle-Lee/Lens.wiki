@@ -12,7 +12,7 @@
 * [DataDump](https://github.com/iqiyi/Lens/wiki/data-dump)
 * Object Watch
 * [快捷方式](https://github.com/iqiyi/Lens/wiki/quick-entrance)
-* AB 测试
+* [AB 测试](https://github.com/iqiyi/Lens/wiki/ab-test)
 #### 3. 如何接入  
 1. 为项目添加Lens SDK 依赖
 ```Groovy
