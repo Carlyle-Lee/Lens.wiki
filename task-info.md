@@ -30,7 +30,7 @@ Lens 本身并未提供hook 能力。任务分析功能对外暴露了`TimeStamp
 gralde dependency  
 ```Groovy
 dependencies {
-	   debugImplementation 'carl.lee.lens:lens-yhook:1.0.5'
+	   debugImplementation 'carl.lee.yhook:lens-yhook:1.1.0'
 	}
 ```
 
