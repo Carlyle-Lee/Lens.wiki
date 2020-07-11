@@ -19,7 +19,7 @@ LensUtil.watchField("FieldName", objectRef);
 + 界面分析功能中Activity 信息页面，“查看Activity对象引用信息”按钮
 + 界面分析功能中选控件进入当前组件页面，点击页面最下方按钮
 
-![img](pics/img_ui_widget_info.png)
+<img src="pics/img_ui_widget_info.png" width="100" />
 
 
 
