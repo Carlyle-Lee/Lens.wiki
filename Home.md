@@ -10,7 +10,7 @@
 * [网络分析](https://github.com/iqiyi/Lens/wiki/net-info)
 * [DataExplorer](https://github.com/iqiyi/Lens/wiki/data-explorer)
 * [DataDump](https://github.com/iqiyi/Lens/wiki/data-dump)
-* Object Watch
+* [Object Watch](https://github.com/iqiyi/Lens/wiki/Object-Watch)
 * [快捷方式](https://github.com/iqiyi/Lens/wiki/quick-entrance)
 * [AB 测试](https://github.com/iqiyi/Lens/wiki/ab-test)
 #### 3. 如何接入  
