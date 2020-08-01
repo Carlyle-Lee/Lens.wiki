@@ -39,8 +39,24 @@ LensUtil.buildConfig()
 开启数据展示功能。 可以通过KeyLog 将数据直接打印到悬浮窗上。  
 
 ***public ConfigBuilder enableLaunchTime(boolean enable)*** 
-开启任务分析功能。用于抓取某个阶段的任务信息。  
+开启任务分析功能。用于抓取某个阶段的任务信息。具体使用方法参见[任务分析](https://github.com/iqiyi/Lens/wiki/task-info)
 
 ***public ConfigBuilder enableActivityAnalyzer(boolean enable)***  
-开启页面分析功能。 可展示当前页面信息。视图拾取，ViewDebug 等。具体使用参见 页面分析。
+开启页面分析功能。 可展示当前页面信息。视图拾取，ViewDebug 等。具体使用参见 [页面分析](https://github.com/iqiyi/Lens/wiki/ui-analyze)。
+
+***public ConfigBuilder addCustomJumpEntrance***  
+设置自定义的跳转入口。 参考 [快捷入口](https://github.com/iqiyi/Lens/wiki/quick-entrance)  
+
+***public ConfigBuilder addCustomBlockEntrance(String[] blockKeys, ICustomBlockFactory blockFactory)***  
+设置自定义的功能开关。 待验证。  
+
+***public ConfigBuilder enableCrashInfo(boolean enable) ***  
+支持崩溃拦截功能。打开后可拦截java 崩溃，并将崩溃栈展示出来。  
+
+***public ConfigBuilder initAsPluginMode(boolean plugin)***  
+直接使用Lens.isSDKMode()设置即可。  
+
+***public ConfigBuilder setHookFrameWorkImpl(IHookFrameWork frameWorkImpl)*** 
+设置hook框架实现层。设置后Lens 设置界面才会展示与hook 相关的功能。  
+
 
