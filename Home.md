@@ -49,6 +49,8 @@ LensUtil.buildConfig()
 ```
 
 #### 4. API 文档  
+1. LensUtil.buildConfig
+
 
 
 
