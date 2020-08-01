@@ -49,7 +49,7 @@ LensUtil.buildConfig()
 ```
 
 #### 4. API 文档  
-1. LensUtil.buildConfig
+1. [LensUtil.buildConfig](https://github.com/iqiyi/Lens/wiki/LensUtil.buildConfig)
 
 
 
