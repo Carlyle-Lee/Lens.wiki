@@ -20,8 +20,8 @@
 1. 为项目添加Lens SDK 依赖
 ```Groovy
 dependencies {
-    debugImplementation 'com.iqiyi.lens:lens:1.1.0'
-    releaseImplementation 'com.iqiyi.lens:lens-no-op:1.1.0'
+    debugImplementation 'carl.lee.lens:lens:1.2.4'
+    releaseImplementation 'carl.lee.lens:lens-no-op:1.2.4'
 }
 ```
 2. 在项目中初始化Lens。 
